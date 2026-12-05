@@ -187,5 +187,5 @@
 <text x="508.0" y="696.0" font-size="11" fill="#222" text-anchor="end" transform="rotate(-90 508.0 696.0)">GND</text>
 <text x="670.6" y="645.2" font-size="11" fill="#222" text-anchor="start" transform="rotate(-90 670.6 645.2)">+3V3</text>
 <text x="670.6" y="696.0" font-size="11" fill="#222" text-anchor="end" transform="rotate(-90 670.6 696.0)">GND</text>
-<path d="M157.6,543.6L167.6,553.6M157.6,553.6L167.6,543.6" stroke="#00f"/>
+<path d="M157.6,543.6L167.6,553.6M157.6,553.6L167.6,543.6" stroke="#e66e19"/>
 </svg>
